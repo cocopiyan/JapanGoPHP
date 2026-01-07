@@ -1,0 +1,118 @@
+/* --- 全域質感設定 --- */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* 質感漸層背景 */
+    min-height: 100vh;
+}
+
+/* --- 標題區塊強化 --- */
+header {
+    background: linear-gradient(135deg, #1976d2 0%, #003d7a 100%);
+    padding: 60px 20px;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); /* 底部斜邊切線 */
+    margin-bottom: -20px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* --- 測驗主容器：極致豐富效果 --- */
+.quiz-box {
+    max-width: 650px;
+    background: rgba(255, 255, 255, 0.9); /* 半透明白 */
+    backdrop-filter: blur(10px); /* 💡 毛玻璃效果 */
+    margin: 40px auto;
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15); /* 深層陰影 */
+    border: 1px solid rgba(255,255,255,0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+/* 裝飾用的亮色頂條 */
+.quiz-box::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 8px;
+    background: linear-gradient(90deg, #1e90ff, #ff4757, #2ed573); /* 彩虹頂條 */
+}
+
+/* 題目樣式：豐富字體效果 */
+#question {
+    font-size: 24px;
+    color: #2c3e50;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    font-weight: 800;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+/* 題目下方的小裝飾線 */
+#question::after {
+    content: "";
+    position: absolute;
+    bottom: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 60px; height: 4px;
+    background: #1e90ff;
+    border-radius: 10px;
+}
+
+/* --- 選項按鈕：豐富的互動感 --- */
+#choices button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 18px 25px;
+    margin: 15px 0;
+    border: 2px solid #e0e0e0;
+    background: #fff;
+    color: #444;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* 彈性動畫 */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+/* 滑鼠移入：豐富的顏色變換 */
+#choices button:hover {
+    background: #1e90ff;
+    color: #fff;
+    border-color: #1e90ff;
+    transform: translateY(-5px) scale(1.02); /* 浮起並稍微放大 */
+    box-shadow: 0 10px 20px rgba(30, 144, 255, 0.3);
+}
+
+/* 點擊瞬間的回饋 */
+#choices button:active {
+    transform: scale(0.95);
+}
+
+/* --- 結果顯示區：豐富的情緒色彩 --- */
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    transition: 0.3s;
+}
+
+/* --- Footer 優化 --- */
+footer {
+    background: #1a1a1a;
+    padding: 40px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}

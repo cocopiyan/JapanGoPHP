@@ -1,0 +1,159 @@
+/* --- 全域設定 --- */
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", "微軟正黑體", sans-serif;
+    background: #f0f2f5; /* 稍微深一點的背景讓白卡片更立體 */
+    color: #333;
+}
+
+/* --- Header 漸層優化 --- */
+header {
+    background: linear-gradient(135deg, #1565c0, #1e90ff); /* 更深邃的藍色漸層 */
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    opacity: 0.9;
+    margin-top: 10px;
+}
+
+/* --- 導覽列 --- */
+nav {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    padding: 18px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+nav li:hover {
+    background: #f0f7ff;
+    color: #1e90ff;
+}
+
+/* --- 卡片容器佈局 --- */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); /* 自動網格 */
+    gap: 25px;
+}
+
+/* --- 攻略卡片樣式 --- */
+.card {
+    background: white;
+    border-radius: 20px; /* 更圓潤 */
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eee;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 卡片懸浮效果 */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: #1565c0;
+    font-size: 1.25rem;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card h2::before {
+    content: "💡"; /* 統一標題前的裝飾 */
+}
+
+/* 題目文字 */
+.note-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* 💡 攻略解析盒樣式 */
+.explanation-box {
+    background: #f8fbff;
+    border-left: 4px solid #1e90ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #5a6a7a;
+    line-height: 1.5;
+}
+
+.explanation-box strong {
+    color: #1e90ff;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* --- 底部按鈕 --- */
+.cta-container {
+    grid-column: 1 / -1; /* 橫跨所有欄位 */
+    text-align: center;
+    margin-top: 20px;
+}
+
+.save-btn {
+    padding: 15px 40px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(30,144,255,0.3);
+    transition: 0.3s;
+}
+
+.save-btn:hover {
+    background: #1565c0;
+    transform: scale(1.05);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #2c3e50;
+    color: #bdc3c7;
+    margin-top: 60px;
+    font-size: 14px;
+}
